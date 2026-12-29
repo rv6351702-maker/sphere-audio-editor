@@ -1,0 +1,13 @@
+.gradle/
+build/
+*/build/
+*/*/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+app/sphere-release.jks
+*.keystore
+*.jks
+captures/
+.cxx/
